@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(45deg, #181717,#212121);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.area{
+    height: 75%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.board{
+    min-height: 200px;
+    max-height: 800px;
+    min-width: 200px;
+    max-width: 800px;
+    width: 40%;
+    aspect-ratio: 1/1;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 3px;
+    border: 2px solid transparent;
+    box-shadow: 0px 0px 3px black;
+    background: linear-gradient(45deg,rgb(167, 142, 0),rgb(206, 175, 1));
+    position: relative;
+}
+.cell{
+    background: linear-gradient(45deg,rgb(8, 8, 8),#201f1f);
+    transition: .5s;
+    display: flex;
+    color: rgb(167, 142, 0);
+    font-family: monospace;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    font-size: clamp(2rem,4vw,10rem);
+    width: 100%;
+    aspect-ratio: 1/1;
+}
+.cell:hover{
+    transition: .2s;
+    background:rgb(118, 84, 6);
+}
+#score{
+    min-width: 200px;
+    max-width: 800px;
+    height: 13%;
+    width: 50%;
+    background: linear-gradient(45deg,rgb(8, 8, 8),#201f1f);
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 2px solid rgb(167, 142, 0);
+    box-shadow: 0px 0px 2px black;
+    color: rgb(167, 142, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: clamp(1rem,2vw,4rem);
+}
+#restart{
+    min-width: 100px;
+    max-width: 400px;
+    height: 10%;
+    width: 30%;
+    background: rgb(167, 142, 0);
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 2px solid black;
+    box-shadow: 0px 0px 2px rgb(167, 142, 0);
+    transition: .5s;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    cursor: pointer;
+    font-size: clamp(1rem,2vw,4rem);
+}
+#restart:hover{
+    transition: .5s;
+    background: black;
+    box-shadow: 0px 0px 2px black;
+    border: 2px solid rgb(167, 142, 0);
+    color: rgb(167, 142, 0);
+}
