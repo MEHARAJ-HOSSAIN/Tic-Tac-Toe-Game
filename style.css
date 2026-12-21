@@ -98,3 +98,71 @@
     border: 2px solid rgb(167, 142, 0);
     color: rgb(167, 142, 0);
 }
+#winline{
+    position: absolute;
+    z-index: -2;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#s1,#s2,#s3,#s4,#s5,#s6{
+    position: absolute;
+    height: 2%;
+    width: 90%;
+    background: rgb(167, 142, 0);
+    border: 1px solid black;
+    border-radius: 12px;
+    box-shadow: 0px 0px 2px black;
+    transition: 1s;
+}
+#s1{
+    bottom: 83%;
+    opacity: 0;
+}
+#s2{
+    opacity: 0;
+}
+#s3{
+    top: 83%;
+    opacity: 0;
+}
+#s4{
+    transform: rotate(90deg);
+    right: 39%;
+    opacity: 0;
+}
+#s5{
+    transform: rotate(90deg);
+    opacity: 0;
+}
+#s6{
+    transform: rotate(90deg);
+    left: 39%;
+    opacity: 0;
+}
+#s7{
+    transform: rotate(45deg);
+    position: absolute;
+    height: 2%;
+    width: 110%;
+    background: rgb(167, 142, 0);
+    border: 1px solid black;
+    border-radius: 12px;
+    box-shadow: 0px 0px 2px black;
+    opacity: 0;
+    transition: 1s;
+}
+#s8{
+    transform: rotate(-45deg);
+    position: absolute;
+    height: 2%;
+    width: 110%;
+    background: rgb(167, 142, 0);
+    border: 1px solid black;
+    border-radius: 12px;
+    box-shadow: 0px 0px 2px black;
+    opacity: 0;
+    transition: 1s;
+}
